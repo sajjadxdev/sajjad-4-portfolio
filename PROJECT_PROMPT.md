@@ -18,7 +18,7 @@ You are a senior full-stack engineer and designer. Build a production-ready pers
   - Phone: +92 316 6400174
   - GitHub: https://github.com/sajjadxdev
   - LinkedIn: https://linkedin.com/in/sajjadxdev
-  - Current role: AI Engineer at Apptex Software Solution (Aug 2025 – Present)
+  - Current role: AI Engineer at Apptex Software Solution (Apr 2025 – Present)
 
 ---
 
@@ -188,10 +188,9 @@ Background `#e3dac9`, two columns.
 - Left (sticky at 110px): label "THE PERSON BEHIND THE WORK", heading **"Technical depth."** / red **"Human communication."**, then a dark **profile card**: 72px round avatar with red ring, name "Sajjad Ahmad", role "AI Engineer · Islamabad, PK", a status row with a pulsing green dot "Currently AI Engineer at **Apptex Software Solution**", focus pills (Generative AI, Agentic AI, RAG, Computer Vision, APIs, Deployment), and two buttons "Let's talk ↗" (cream, → #contact) and "See my work" (→ #work).
 - Right: large lead paragraph "I'm Sajjad Ahmad, an AI Engineer based in Islamabad. I turn complex AI capabilities into clear, maintainable products teams can actually use." then "My work spans Generative AI, Agentic AI, RAG, computer vision, backend APIs, and deployment. I care about clean architecture, measurable performance, and handing over systems that keep working after launch."
 - "EXPERIENCE" vertical timeline (rail with dots; the current job has a pulsing red dot, a dark card and a red "NOW" badge; other cards are glass and slide right on hover):
-  1. AI Engineer — Apptex Software Solution — Aug 2025 – Present
-  2. Machine Learning Trainee — ML1 Pvt Ltd — Apr 2025 – Jun 2025
-  3. Chatbot Developer — INNOVATION.TECH — Jan 2025 – Apr 2025
-  4. Generative AI & ML Intern — VersatileSoft — Apr 2023 – Oct 2024
+  1. AI Engineer — Apptex Software Solution — Apr 2025 – Present
+  2. Machine Learning Trainee — ML1 Pvt Ltd — Jan 2025 – Apr 2025
+  3. Generative AI & ML Intern — VersatileSoft — Oct 2021 – Mar 2023
 
 ### 6.6 Writing — latest articles
 Heading: **"Notes from"** / red **"the build."** with "All articles ↗" link to `/blog`. Uses the 5 newest posts (sorted by `publishedAt` desc):
