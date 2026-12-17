@@ -120,10 +120,9 @@ const projects = [
 ];
 
 const experience = [
-  ["AI Engineer", "Apptex Software Solution", "Aug 2025 – Present"],
-  ["Machine Learning Trainee", "ML1 Pvt Ltd", "Apr 2025 – Jun 2025"],
-  ["Chatbot Developer", "INNOVATION.TECH", "Jan 2025 – Apr 2025"],
-  ["Generative AI & ML Intern", "VersatileSoft", "Apr 2023 – Oct 2024"],
+  ["AI Engineer", "Apptex Software Solution", "Apr 2025 – Present"],
+  ["Machine Learning Trainee", "ML1 Pvt Ltd", "Jan 2025 – Apr 2025"],
+  ["Generative AI & ML Intern", "VersatileSoft", "Oct 2021 – Mar 2023"],
 ];
 
 const tapeItems = [
